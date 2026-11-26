@@ -1,8 +1,10 @@
 # 图片编辑
 
-MyPaste extension `com.mypaste.image-edit` (version `3.0.3`).
+MyPaste extension `com.mypaste.image-edit` (version `3.1.1`).
 
 在本地裁剪、旋转、翻转、标注与马赛克，另存为新的图片条目或复制到剪贴板；原图保持不变。编辑只作用于宿主交给本次命令的那一张图片。
+
+同一个页面也是设置窗口里的「图片编辑」菜单页（`menus[]`）：菜单页没有条目可用，页面说明编辑要从已有图片上发起。
 
 This repository is an independent copy extracted from the former `mypaste-code-extensions` monorepo at commit `2af6675ab1473c9e38146ea0b6da68256a293440`. It contains only this extension's tracked source files. The published `.mypaste-plugin` archives and marketplace index live in [`mypaste-extensions-catalog`](https://github.com/mypaste/mypaste-extensions-catalog).
 
