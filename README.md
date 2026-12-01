@@ -1,6 +1,8 @@
 # 图片编辑
 
-MyPaste extension `com.mypaste.image-edit` (version `3.3.0`).
+MyPaste extension `com.mypaste.image-edit` (version `3.3.1`).
+
+这个页面也列在 ⌘K 启动器里：输入 `>` 找到「图片编辑」即可打开。
 
 在本地裁剪、旋转、翻转、标注与马赛克，另存为新的图片条目或复制到剪贴板；原图保持不变。编辑只作用于宿主交给本次命令的那一张图片。
 
